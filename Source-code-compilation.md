@@ -15,4 +15,4 @@ To install source code in _Eclipse_:
 
 ### Tests
 
-Two _JUnit_ classes are provided. `DecodeJsonTest` allows to check how the JSON parsing library works. `ServerTest` performs functional tests, activating a test server and sending it a few test JSON documents.
+Two _JUnit_ classes are provided. `DecodeJsonTest` allows to check how the JSON parsing library works. `ServerTest` performs functional tests, activating a test server and sending it a few JSON test documents.
