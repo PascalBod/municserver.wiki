@@ -1,3 +1,3 @@
 # Project documentation
 
-* [[Application architecture|applicationArchitecture]]
+* [[Application architecture|Application architecture]]
