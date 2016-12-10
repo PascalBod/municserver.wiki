@@ -12,4 +12,8 @@ Main class is `Server`.
 
 `DecodeJson` decodes various JSON documents that can be received. Currently, only decoding of _presence_ and _track_ data is performed. But it's easy to implement decoding of other types of documents.
 
-Tests (unit tests and functional tests) are provided in `municserver/test` folder. 
+Tests (unit tests and functional tests) are provided in `municserver/test` folder.
+
+## Important
+
+This server is not a production grade one. It aims at demonstrating how to decode JSON documents sent by CloudConnect webhook.
