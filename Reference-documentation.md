@@ -24,4 +24,4 @@
 
 ## Base64 online decoder
 
-* [tomeko.net: to hexadecimal string](http://tomeko.net/online_tools/base64.php?lang=en)
+* [base64 to hexadecimal or UTF-8](http://kjur.github.io/jsjws/tool_b64udec.html)
