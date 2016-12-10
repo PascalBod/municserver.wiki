@@ -20,6 +20,7 @@
 * [JSON website](http://www.json.org/)
 * [JSON Processing - JSR 353: Java API for JSON Processing - Reference Implementation](https://jsonp.java.net/)
 * [JSON Processing API Javadoc](https://json-processing-spec.java.net/nonav/releases/1.0/fcs/javadocs/index.html)
+* [online JSON viewer](http://jsonviewer.stack.hu/)
 
 ## Base64 online decoder
 
