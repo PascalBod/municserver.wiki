@@ -2,6 +2,6 @@
 
 * [[Application architecture | Application architecture]]
 * [[Reference documentation | Reference documentation]]
-* [[Source code compilation | Source code compilation]]
+* [[Source code installation | Source code installation]]
 * [[Docker container | Docker container]]
 * [[History | History]]
